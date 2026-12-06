@@ -5,6 +5,19 @@
     <link>https://speechshield.app/appcast.xml</link>
     <language>ko</language>
     <item>
+      <title>0.13.0 beta</title>
+      <pubDate>Sun, 06 Dec 2026 03:49:45 +0000</pubDate>
+      <description xml:lang="ko"><![CDATA[<h3>새 기능</h3><ul><li>오버레이에 자막형 모드를 추가했습니다. Translation에서 창 배경 없이 최근 자막만 영화 자막처럼 화면 아래 가운데에 띄웁니다. 포인터를 올리면 테두리와 컨트롤이 나타납니다.</li><li>설정 → 오버레이 → 자막형에서 글자 색(흰색, 검정, 노랑), 글자 크기, 외곽선과 두께, 그림자와 번짐, 화면에 남길 줄 수, 원문 표시를 따로 고를 수 있습니다. 견본 자막으로 바로 확인할 수 있고, 글자 색과 크기는 오버레이 … 메뉴에서도 바꿉니다.</li></ul>]]></description>
+      <sparkle:fullReleaseNotesLink xml:lang="ko">https://speechshield.app/changelog#v0.13.0</sparkle:fullReleaseNotesLink>
+      <description xml:lang="en"><![CDATA[<h3>New</h3><ul><li>New Subtitles overlay mode. In Translation it shows only the latest captions at the bottom center, like film subtitles, with no window behind them. Hover over it to see its edge and the controls.</li><li>Settings → Overlay → Subtitles sets the text color (white, black or yellow), text size, outline and its thickness, shadow and its blur, how many lines stay on screen, and whether the original shows. A sample subtitle previews each change, and the color and size are also in the overlay's … menu.</li></ul>]]></description>
+      <sparkle:fullReleaseNotesLink xml:lang="en">https://speechshield.app/en/changelog#v0.13.0</sparkle:fullReleaseNotesLink>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>0.13.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/youngjae99/speechshield-releases/releases/download/v0.13.0/SpeechShield-0.13.0.dmg" type="application/octet-stream" sparkle:edSignature="SLFcbyOZBhAEM+1xzuELuxEJEQ3xlspYkqv4cvt5miq+dCjIFzvDvdw0pVA7ZsJpKclfHGzcDN1BNsB0yyXCCQ==" length="5344009"/>
+    </item>
+    <item>
       <title>0.12.1 beta</title>
       <pubDate>Thu, 03 Dec 2026 14:45:42 +0000</pubDate>
       <description xml:lang="ko"><![CDATA[<h3>개선</h3><ul><li>Translation이 스피커로 나오는 영상·통화 소리를 더 이상 바꾸지 않습니다. Translation은 이제 듣는 소리 설정과 상관없이 Mac에서 재생되는 소리만 듣고, 마이크와 에코 제거를 켜지 않습니다.</li></ul>]]></description>
